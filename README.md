@@ -3,9 +3,9 @@
 </p>
 
 <p align="left">
-  <a href="https://soosdsgzc.github.io/"><picture><img src="assets/web.svg" width="22" align="absmiddle" alt="个人网站"></picture></a>&nbsp;&nbsp;<strong>个人网站</strong>　<a href="https://soosdsgzc.github.io/">soosdsgzc.github.io</a><br>
-  <picture><img src="assets/wechat.svg" width="22" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>公众号</strong>　　「AI大白说」<br>
-  <a href="mailto:soosdsgzc@mail.grokbot.com"><picture><img src="assets/mail.svg" width="22" align="absmiddle" alt="写邮件"></picture></a>&nbsp;&nbsp;<strong>联系邮箱</strong>　<a href="mailto:soosdsgzc@mail.grokbot.com">soosdsgzc@mail.grokbot.com</a>
+  <a href="https://soosdsgzc.github.io/"><picture><img src="assets/web.svg" width="21" align="absmiddle" alt="个人网站"></picture></a>&nbsp;<strong>网站</strong>　&nbsp;&nbsp;<a href="https://soosdsgzc.github.io/">soosdsgzc.github.io</a><br>
+  <picture><img src="assets/wechat.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;<strong>公众号</strong>&nbsp;&nbsp;「AI大白说」<br>
+  <a href="mailto:soosdsgzc@mail.grokbot.com"><picture><img src="assets/mail.svg" width="21" align="absmiddle" alt="写邮件"></picture></a>&nbsp;<strong>邮箱</strong>　&nbsp;&nbsp;<a href="mailto:soosdsgzc@mail.grokbot.com">soosdsgzc@mail.grokbot.com</a>
 </p>
 
 ## <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 精选项目
