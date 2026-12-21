@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>光谱 Spectrum</title>
+  <defs>
+    <linearGradient id="aqua" x1=".14" y1=".83" x2=".85" y2=".12">
+      <stop stop-color="#0145bc"/>
+      <stop offset="1" stop-color="#1ce7bc"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".03" y1=".29" x2=".93" y2=".71">
+      <stop stop-color="#14abff"/>
+      <stop offset="1" stop-color="#3144fa"/>
+    </linearGradient>
+    <linearGradient id="violet" x1=".14" y1=".83" x2=".85" y2=".12">
+      <stop stop-color="#3412b4"/>
+      <stop offset="1" stop-color="#a960ff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(32 32) skewX(-3) translate(-32 -32)">
+    <path fill="url(#aqua)" d="M6 23C6 12 15 3 27 3H59Q62 3 60.4 5.5L53.2 16.6Q51.7 19 48 19H22L6 23Z"/>
+    <path fill="url(#violet)" transform="rotate(180 32 32)" d="M6 23C6 12 15 3 27 3H59Q62 3 60.4 5.5L53.2 16.6Q51.7 19 48 19H22L6 23Z"/>
+    <path fill="url(#blue)" d="M6 23C6 17.4 11 15 18 17L45 25Q58 29 58 41C58 46.6 53 49 46 47L19 39Q6 35 6 23Z"/>
+  </g>
+</svg>

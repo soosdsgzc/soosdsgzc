@@ -11,31 +11,40 @@
 ## <picture><img src="assets/lab.svg" width="27" align="absmiddle" alt=""></picture> 精选项目
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<a href="projects/yunfan.md"><img width="480" src="assets/projects/yunfan.png" alt="云帆 Work 3.0"></a><br><a href="projects/yunfan.md"><strong>云帆 Work 3.0</strong></a><br>查制度、拟出差申请，提交前由本人确认。
-</td>
-<td width="50%" valign="top">
-<a href="projects/classbee.md"><img width="480" src="assets/projects/classbee.png" alt="ClassBee · 伴学"></a><br><a href="projects/classbee.md"><strong>ClassBee</strong></a> · <a href="https://github.com/class-bee/ClassBee">仓库</a><br>从批改卷找出全班常错的题，追踪学习进展。
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="projects/qingye.md"><img width="480" src="assets/projects/field.png" alt="晴野方块"></a><br><a href="projects/qingye.md"><strong>晴野方块</strong></a> · <a href="https://soosdsgzc.github.io/qingye/">试玩</a><br>探索浮岛、采集材料，亲手搭一间小屋。
-</td>
-<td width="50%" valign="top">
-<picture><img width="480" src="assets/projects/evaluation.png" alt="评测台"></picture><br><strong>评测台</strong><br>迭代中。
-</td>
-</tr>
+  <tr><th align="left" width="23%">项目</th><th align="left" width="51%">做什么</th><th align="center" width="16%">最近更新</th><th align="center" width="10%">Star</th></tr>
+  <tr>
+    <td><a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="23" align="absmiddle" alt=""></picture>&nbsp;<strong>云帆 Work</strong></a></td>
+    <td>把一句出差需求填成申请，核对预算后再确认。 <a href="https://soosdsgzc.github.io/yunfan-work/">体验</a></td>
+    <td align="center"><a href="https://github.com/soosdsgzc/yunfan-work/commits"><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/yunfan-work?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></a></td>
+    <td align="center"><a href="https://github.com/soosdsgzc/yunfan-work/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/yunfan-work?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
+  </tr>
+  <tr>
+    <td><a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="23" align="absmiddle" alt=""></picture>&nbsp;<strong>ClassBee</strong></a></td>
+    <td>帮老师复核异常试卷，找出全班最需要讲的题。 <a href="https://github.com/class-bee/ClassBee">团队仓库</a></td>
+    <td align="center"><a href="https://github.com/class-bee/ClassBee/commits"><img alt="更新" src="https://img.shields.io/github/last-commit/class-bee/ClassBee?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></a></td>
+    <td align="center"><a href="https://github.com/class-bee/ClassBee/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/class-bee/ClassBee?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="23" align="absmiddle" alt=""></picture>&nbsp;<strong>晴野方块</strong></a></td>
+    <td>在 3D 浮岛上采集材料，和伙伴一起搭出小屋。 <a href="https://soosdsgzc.github.io/qingye/">试玩</a></td>
+    <td align="center"><a href="https://github.com/soosdsgzc/sunnyfield-blocks/commits"><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></a></td>
+    <td align="center"><a href="https://github.com/soosdsgzc/sunnyfield-blocks/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="23" align="absmiddle" alt=""></picture>&nbsp;<strong>光谱评测台</strong></a></td>
+    <td>把需求拆成测试题，对比版本，逐题追查失败原因。 <a href="https://soosdsgzc.github.io/spectrum-eval/">体验</a></td>
+    <td align="center"><a href="https://github.com/soosdsgzc/spectrum-eval/commits"><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/spectrum-eval?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></a></td>
+    <td align="center"><a href="https://github.com/soosdsgzc/spectrum-eval/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/spectrum-eval?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
+  </tr>
 </table>
 
 ## <picture><img src="assets/skills.svg" width="27" align="absmiddle" alt=""></picture> Skills
 
 <table>
 <tr><th align="left" width="220">Skill</th><th align="left" width="520">使用场景</th><th width="94">下载</th></tr>
-<tr><td><a href="skills/evaluate-models/README.md"><strong>模型选型与评测</strong></a></td><td>把业务风险写成测试题，按证据复核模型表现。</td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/evaluate-models.zip">ZIP</a></td></tr>
-<tr><td><a href="skills/make-notes/README.md"><strong>制作笔记</strong></a></td><td>合并课件、转写和随手记，生成离线 HTML 讲义。</td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/make-notes.zip">ZIP</a></td></tr>
-<tr><td><a href="skills/illustrated-scene-design/README.md"><strong>插画场景设计</strong></a></td><td>设计场景热点、手机布局和从详情返回的交互。</td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/illustrated-scene-design.zip">ZIP</a></td></tr>
+<tr><td><a href="skills/evaluate-models/README.md"><strong>模型选型与评测</strong></a></td><td>把业务风险写成测试题，按证据复核模型表现。 <a href="https://soosdsgzc.github.io/examples/evaluate-models.html">示例</a></td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/evaluate-models.zip">ZIP</a></td></tr>
+<tr><td><a href="skills/make-notes/README.md"><strong>制作笔记</strong></a></td><td>合并课件、转写和随手记，生成离线 HTML 讲义。 <a href="https://soosdsgzc.github.io/examples/make-notes.html">示例</a></td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/make-notes.zip">ZIP</a></td></tr>
+<tr><td><a href="skills/illustrated-scene-design/README.md"><strong>插画场景设计</strong></a></td><td>设计场景热点、手机布局和从详情返回的交互。 <a href="https://soosdsgzc.github.io/examples/illustrated-scene-design.html">示例</a></td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/illustrated-scene-design.zip">ZIP</a></td></tr>
 </table>
 
 ## <picture><img src="assets/pencil.svg" width="27" align="absmiddle" alt=""></picture> 写作
@@ -61,10 +70,10 @@
 
 ### Featured projects
 
-- [Yunfan Work](projects/yunfan.md) — Prepare a travel request, check company policy and let the employee approve submission.
-- [ClassBee](projects/classbee.md) — A team project that helps teachers see which questions a class struggled with and follow individual progress.
-- [Qingye Blocks](projects/qingye.md) — Explore and build in a single-player 3D sandbox. [Play on desktop](https://soosdsgzc.github.io/qingye/).
-- Evaluation workbench — In development.
+- [Yunfan Work 3.0](https://github.com/soosdsgzc/yunfan-work) — Turn a travel request into a draft and review the budget before confirming. [Try the demo](https://soosdsgzc.github.io/yunfan-work/).
+- [ClassBee](projects/classbee.md) — Review flagged answer sheets and identify questions to revisit in class. [Team repository](https://github.com/class-bee/ClassBee).
+- [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) — Explore and build in a single-player 3D sandbox. [Play on desktop](https://soosdsgzc.github.io/qingye/).
+- [Spectrum](https://github.com/soosdsgzc/spectrum-eval) — Design Agent tests and compare releases using a shared set of cases. [Explore the sample report](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare).
 
 ### Skills
 

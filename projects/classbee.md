@@ -1,60 +1,51 @@
 <div align="center">
 
-# ClassBee · 伴学
+<img src="../assets/logos/classbee.svg" width="86" alt="小伴">
 
-**从一叠批改卷里，找出下一节课最值得讲的那道题。**
+# 小伴 ClassBee · 教师工作台
 
-团队项目 · 全流程参与 · 中小学教师学情分析
+**讲评课只有十分钟，先讲哪道题？**
 
-[项目仓库](https://github.com/class-bee/ClassBee) · [使用说明](https://github.com/class-bee/ClassBee#readme) · [版本记录](https://github.com/class-bee/ClassBee/releases) · [返回主页](https://github.com/soosdsgzc)
+团队项目　·　全流程参与　·　教师工作台 UI v24
 
-<img width="710" src="../assets/projects/classbee.png" alt="ClassBee 标识和试卷、统计、课堂讲解三幅项目插画">
+[下载离线演示 ZIP](https://raw.githubusercontent.com/class-bee/ClassBee/14d728ae036b584f8095b64f45a52691dac66876/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC/%E5%B0%8F%E4%BC%B4ClassBee-%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC.zip)　·　[版本说明](https://github.com/class-bee/ClassBee/releases/tag/classbee-ui-v24)　·　[团队仓库](https://github.com/class-bee/ClassBee)　·　[返回主页](https://github.com/soosdsgzc)
 
 </div>
 
-## 为什么从批改卷出发
+![教师工作台上有八个班级、近期试卷、成绩趋势和待办事项](../assets/projects/classbee-main.png)
 
-老师已经在卷面上画过红叉、写过扣分。准备讲评时，还得重新统计哪一道错得最多、谁连续错了两次。ClassBee 把这些标记关联回题目，再按学生、题目和知识点组织起来。
+老师打开工作台，先看见四年级（1）班的平均分 **81.8**，旁边还有 **3 份待复核**。这两个数字放在一起，老师才能判断现在的统计覆盖了多少人。
 
-我参与了团队从需求梳理、试卷处理到学情展示与验收的全过程。这里重点介绍其中一个产品判断：系统在什么地方需要停下来，给老师一次核对的机会。
+我参与了从需求梳理、试卷处理到学情展示与验收的全过程。设计里有个取舍值得单独讲。老师一次要处理几十张卷子，逐张点击很慢，全部自动确认又容易把错认的分数写进学生档案。我们把需要判断的卷子单独列出来。
 
-## 一次讲评怎么准备
+## 用六份示例卷试一次
 
-假设老师要讲一份分数练习。以下为虚构示例。
+下载并解压上方 ZIP，在浏览器打开 `小伴ClassBee-最新版本.html`。下方截图均来自这个版本，姓名、分数和卷面都是演示数据，识别过程为模拟，伴学助手使用预设回答。
 
-| 看到的现象 | 老师下一步可以做什么 |
+### 01　从工作台录入试卷
+
+选「录入试卷」，核对班级与试卷名称，点击「体验示例卷（6 份）」。无需提供学生资料。
+
+![选择班级、考试日期、试卷名称和内置示例卷](../assets/projects/classbee-input.png)
+
+### 02　把时间留给异常卷
+
+这批卷子有 **2 份异常、4 份可批量确认**。右边选一份异常卷，左边能直接对照题目、作答和批改标记。老师可以先处理无异常的四份，再逐题核实另外两份。
+
+![六份随堂练习的复核界面，卷面和异常名单并排](../assets/projects/classbee-check.png)
+
+### 03　为讲评课选一道题
+
+回到工作台，点「问问小伴」。这里切换到已有的**第四单元综合测试**。示例班共 42 人，已确认 39 人。问「哪道题最需要讲解？」，小伴指出第 7 题有 17 人答错，建议用米尺讲清小数与单位换算。老师可以据此准备一段具体的演示。
+
+![问问小伴给出第七题的错题人数、知识点、讲解建议与均分的统计范围](../assets/projects/classbee-ask.png)
+
+## 继续了解
+
+| 想看什么 | 从哪里开始 |
 | --- | --- |
-| 第 4 题有 8 份错误记录 | 回到原题，看具体是通分、计算还是读题出了问题 |
-| 同一学生两次在通分题失分 | 打开个人档案核对历史记录，安排针对性练习 |
-| 一张卷子的姓名和学号不匹配 | 单独核对这张卷子，其他人的记录继续处理 |
+| 工作台交互 | [v24 发布说明](https://github.com/class-bee/ClassBee/releases/tag/classbee-ui-v24)，可离线打开 |
+| 试卷识别与本机服务 | [团队仓库的启动说明](https://github.com/class-bee/ClassBee#readme)，完整识别需要相应的本机环境 |
+| 产品与验收 | [功能设计](https://github.com/class-bee/ClassBee/blob/main/docs/功能设计.md) · [验收记录](https://github.com/class-bee/ClassBee/blob/main/docs/验收记录.md) |
 
-同一个红叉可能靠近两道题。如果识别结果直接写入档案，后面整张统计表都会受影响。所以流程里保留了对照原卷、修改题号和确认归档的步骤。
-
-## 快速体验
-
-1. 从[团队仓库](https://github.com/class-bee/ClassBee)下载项目。只想看设计时，打开仓库里的 `竞演/Ink-Portfolio.html`。
-2. 想试用工作台时，在项目目录按下方命令启动本机服务。
-3. 选择示例班和示例卷，依次核对空白卷题号、批改标记和学生匹配结果。
-4. 确认归档后，从班级总览进入一道错题，再打开学生档案。检查能否回到支持这条判断的原题。
-
-```sh
-git clone https://github.com/class-bee/ClassBee.git
-cd ClassBee
-./start.sh --open
-```
-
-## 环境与限制
-
-| 需求 | 条件 |
-| --- | --- |
-| 浏览展示页 | 浏览器。部分演示资源需联网加载 |
-| 启动本机工作台 | Python 3.9 或以上，默认地址为 `http://127.0.0.1:8765` |
-| 完整试卷识别 | macOS、Xcode Command Line Tools 和端侧识别组件 |
-
-**一定要接在线模型吗？** 可以先用内置示例。部分题型有本地规则。如需在线能力，应先核对将发送的内容和授权范围。
-
-**如何保护学生资料？** 公开演示请用示例班和模拟试卷。不要把真实名单、手写卷面和本地档案提交到公开仓库。
-
-[功能设计](https://github.com/class-bee/ClassBee/blob/main/docs/功能设计.md) · [验收记录](https://github.com/class-bee/ClassBee/blob/main/docs/验收记录.md) · [团队项目许可](../assets/projects/ClassBee-LICENSE.txt)
-
-封面使用团队[展示页](https://github.com/class-bee/ClassBee/blob/main/竞演/Ink-Portfolio.html)中的标识与插画重新排版。
+界面和蜜蜂标识来自团队发布的 [ClassBee UI v24](https://github.com/class-bee/ClassBee/releases/tag/classbee-ui-v24) · [项目许可](../assets/projects/ClassBee-LICENSE.txt)

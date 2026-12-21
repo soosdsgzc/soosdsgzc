@@ -10,6 +10,12 @@
 
 </div>
 
+[![潮汐书屋交互示例，书屋、灯塔、帆船分别通往营业时间、活动日历和本周新书](preview.png)](https://soosdsgzc.github.io/examples/illustrated-scene-design.html)
+
+**[打开交互示例 ↗](https://soosdsgzc.github.io/examples/illustrated-scene-design.html)**　点灯塔旁的「活动日历」，再按 Esc 返回。键盘焦点会回到刚才的入口。手机上也可以走顶部导航。示例使用专门为这家虚构书店绘制的海岸插画。
+
+这是按下方示例制作的 HTML 成品截图。安装包内的 `example.html` 可直接离线打开。
+
 ## 什么时候用
 
 适合带地图、角色或场景的主页和展览导览。提供一张有权使用的主图，说明访客最想做的事、可探索的物件和目标屏幕尺寸。没有图时可以先做布局方案。
@@ -44,4 +50,4 @@
 | 能读取本地文件的助手 | 把解压后的文件夹放进项目，告诉助手「先读 `illustrated-scene-design/SKILL.md`，再按里面的方法完成以下任务」 |
 | 普通对话 | 打开 [SKILL.md](SKILL.md)，将内容与自己的材料一起提供给助手，说明期望的输出格式 |
 
-包里只有 `illustrated-scene-design/SKILL.md`。无需单独安装脚本或配置密钥，实际能否读取附件、生成文件取决于所用工具。示例均为演示，使用自己的材料前请先移除敏感信息。
+技能指令位于 `illustrated-scene-design/SKILL.md`。无需单独安装脚本或配置密钥，实际能否读取附件、生成文件取决于所用工具。示例均为演示，使用自己的材料前请先移除敏感信息。

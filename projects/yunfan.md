@@ -4,9 +4,9 @@
 
 **把一句出差需求，整理成一份本人能核对的申请。**
 
-课堂 OA 场景 · 办公助手 · 项目展示
+课堂 OA 场景 · 办公助手 · [体验申请演示](https://soosdsgzc.github.io/yunfan-work/)
 
-[看一个例子](#从一句话开始) · [验收方法](#怎么检查它是否做对) · [返回主页](https://github.com/soosdsgzc)
+[看一个例子](#从一句话开始) · [验收方法](#怎么检查它是否做对) · [项目源码](https://github.com/soosdsgzc/yunfan-work) · [返回主页](https://github.com/soosdsgzc)
 
 <img width="710" src="../assets/projects/yunfan.png" alt="用云帆飞翼标识和示例需求绘制的项目封面">
 
