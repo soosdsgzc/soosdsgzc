@@ -8,31 +8,65 @@
   <a href="mailto:soosdsgzc@mail.grokbot.com"><picture><img src="assets/mail.svg" width="21" align="absmiddle" alt="写邮件"></picture></a>&nbsp;<strong>邮箱</strong>　&nbsp;&nbsp;<a href="mailto:soosdsgzc@mail.grokbot.com">soosdsgzc@mail.grokbot.com</a>
 </p>
 
-## <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 精选项目
+## <picture><img src="assets/lab.svg" width="27" align="absmiddle" alt=""></picture> 精选项目
 
-<picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[知识库问答](https://soosdsgzc.github.io/#/project/search)**<br>切换手册版本，核对答案引用的原文。
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="projects/yunfan.md"><img width="480" src="assets/projects/yunfan.png" alt="云帆 Work 3.0"></a><br><a href="projects/yunfan.md"><strong>云帆 Work 3.0</strong></a><br>把出差需求整理成申请草稿，查制度、补信息，提交前由本人确认。
+</td>
+<td width="50%" valign="top">
+<a href="projects/classbee.md"><img width="480" src="assets/projects/classbee.png" alt="ClassBee · 伴学"></a><br><a href="projects/classbee.md"><strong>ClassBee · 伴学</strong></a> · <a href="https://github.com/class-bee/ClassBee">仓库</a><br>从批改卷定位共性错题，追踪学生的知识点变化。团队项目，全流程参与。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="projects/qingye.md"><img width="480" src="assets/projects/field.png" alt="晴野方块"></a><br><a href="projects/qingye.md"><strong>晴野方块</strong></a> · <a href="https://soosdsgzc.github.io/qingye/">试玩</a><br>单人 3D 沙盒。带上伙伴探索浮岛，采集、合成，搭一间自己的小屋。
+</td>
+<td width="50%" valign="top">
+<picture><img width="480" src="assets/projects/evaluation.png" alt="评测台"></picture><br><strong>评测台</strong><br>迭代中。
+</td>
+</tr>
+</table>
 
-<picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[AI 会议助手](https://soosdsgzc.github.io/#/project/meeting/intent)**<br>「我可以看看」算接下任务了吗？
+## <picture><img src="assets/skills.svg" width="27" align="absmiddle" alt=""></picture> Skills
 
-<picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[邮件智能体](https://soosdsgzc.github.io/#/project/agent)**<br>发周报前，检查外部收件人和附件。
+| Skill | 可以用来做什么 |
+| --- | --- |
+| [**模型选型与评测**](skills/evaluate-models/README.md) | 把业务风险写成测试题，按证据复核模型表现。 |
+| [**制作笔记**](skills/make-notes/README.md) | 合并课件、转写和随手记，生成离线 HTML 讲义。 |
+| [**插画场景设计**](skills/illustrated-scene-design/README.md) | 设计场景热点、手机布局和从详情返回的交互。 |
 
-## <picture><img src="assets/pencil.svg" width="26" align="absmiddle" alt=""></picture> 产品笔记
+## <picture><img src="assets/pencil.svg" width="27" align="absmiddle" alt=""></picture> 写作
 
-- [什么时候值得加一个 AI 入口？](https://soosdsgzc.github.io/#note-ai-entry)
-- [给知识库出一套「答不上来」的题](https://soosdsgzc.github.io/#note-evidence)
-- [工作流中，哪一步需要人确认？](https://soosdsgzc.github.io/#note-confirmation)
+**「AI大白说」 · 产品实践与评测**
 
-[关于我 ↗](https://soosdsgzc.github.io/#about)　·　[个人网站源码 ↗](https://github.com/soosdsgzc/soosdsgzc.github.io)
+- [都在追 Agent 的时候，为什么老手反而死磕工作流](https://mp.weixin.qq.com/s/OL-vSkht4BEg0n6X3mOsfg)
+- [ADE 会不会成新趋势？](https://mp.weixin.qq.com/s/zdQkY_sCAiqbYWTkkuFLJw)
+- [燃烧吧Token！ 4490 万 Token 跑 90 分钟，拆完 93 条实测后我只留了这两个模型](https://mp.weixin.qq.com/s/j_1A9l7I_JafW3RR8w8OSw)
+
+**跨界小白 AI 笔记**
+
+- [为什么你问AI总是出废话？换个开口方式，效果差出十倍](https://mp.weixin.qq.com/s/Z8TY2k_84eEAKIComhrZ3Q)
+- [“传话筒 vs 老板视角”](https://mp.weixin.qq.com/s/BUJ6idbwSbyFP5cDuUJcbQ)
+- [模型蒸馏到底是什么？](https://mp.weixin.qq.com/s/OLbx-8zfZtvmag_1ezqBcg)
+- [提示词、知识库和微调怎么选？按门店带新人的账算一遍，少交一年学费](https://mp.weixin.qq.com/s/LLPjSQP7jFJZrum5oye8wQ)
+- [不懂代码也能搭 AI 应用](https://mp.weixin.qq.com/s/OEMhbsoyxJXq2GU_1S-Q0w)
+
+[产品笔记 ↗](https://soosdsgzc.github.io/#notes)　·　[关于我 ↗](https://soosdsgzc.github.io/#about)　·　[个人网站源码 ↗](https://github.com/soosdsgzc/soosdsgzc.github.io)
 
 <details>
 <summary><strong>English</strong></summary>
 
-### Featured prototypes
+### Featured projects
 
-- [Knowledge base Q&A](https://soosdsgzc.github.io/#/project/search) — Compare answers when two versions of a manual disagree.
-- [Meeting assistant](https://soosdsgzc.github.io/#/project/meeting/intent) — Does “I can take a look” mean someone has accepted a task?
-- [Email agent](https://soosdsgzc.github.io/#/project/agent) — See what happens when an external recipient is added before sending.
+- [Yunfan Work](projects/yunfan.md) — Prepare a travel request, check company policy and let the employee approve submission.
+- [ClassBee](projects/classbee.md) — A team project that helps teachers see which questions a class struggled with and follow individual progress.
+- [Qingye Blocks](projects/qingye.md) — Explore and build in a single-player 3D sandbox. [Play on desktop](https://soosdsgzc.github.io/qingye/).
+- Evaluation workbench — In development.
 
-[Product notes in Chinese](https://soosdsgzc.github.io/#notes) · [About me](https://soosdsgzc.github.io/#about)
+### Skills
+
+[Model evaluation](skills/evaluate-models/README.md) · [Offline lecture notes](skills/make-notes/README.md) · [Illustrated scene design](skills/illustrated-scene-design/README.md)
 
 </details>
