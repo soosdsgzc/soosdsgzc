@@ -1,13 +1,40 @@
-# Hi, I'm Gong ZhiCheng <img src="assets/puppy-peek.gif" width="84" alt="一只上下浮动、眨眼和吐舌头的垂耳小狗">
-
 <p align="center">
-  <img src="assets/puppy-terminal.svg" width="1000" alt="PuppyOS 终端欢迎页：欢迎来到龚志诚的 GitHub">
+  <picture><img src="assets/zhicheng.svg" width="1060" alt="Hi，我是龚志诚，AI 产品经理。AI 能做，就该让它做吗？"></picture>
 </p>
 
-<p align="center"><sub>小狗先来打个招呼，欢迎来到我的 GitHub。</sub></p>
+你好，我是 **龚志诚**，一名 **AI 产品经理**。做产品时，我喜欢先问一句「如果 AI 猜错了呢？」
 
-你好，我是 **龚志诚**，一名 **AI 产品经理**，喜欢从小问题开始做产品。
+一条答错的规则、一件派错的待办、一封发错的邮件，留给人补救的机会完全不同。我把这些问题做成小原型，试试 AI 可以走到哪一步，哪一步该交还给人。
 
-我关注 **知识检索、智能体与人机协作**。我把真实场景里的疑问做成可以点开的原型，试试不同的选择，再判断哪种更好。这里会记录我的产品推演、项目与笔记，欢迎带着你的场景来交流。
+### <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 产品实验室
 
-✉️ **Email：** [soosdsgzc@mail.grokbot.com](mailto:soosdsgzc@mail.grokbot.com)
+<details>
+<summary><picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>　<strong>知识库问答</strong>　两版手册说法相反，该信哪一版？</summary>
+
+> 旧手册说项目创建者可以恢复归档项目，新手册说只有管理员可以。
+
+我会把两段原文和生效日期放在答案旁边。能确认新版已生效，就告诉用户该找管理员。缺少生效依据时，直接指出分歧，让人知道还要查什么。
+
+</details>
+
+<details>
+<summary><picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>　<strong>AI 会议助手</strong>　说了「我可以看看」，就算接下任务了吗？</summary>
+
+> 「访谈记录我可以看看，谁来整理还得再定。」
+
+我会保留原话，把「整理访谈记录」放进待确认区，负责人留空。换成「我来整理，周五下班前发」，再填入发言人和时间，留给参会人核对。
+
+</details>
+
+<details>
+<summary><picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>　<strong>邮件智能体</strong>　写好了周报，可以直接发出去吗？</summary>
+
+> 草稿已经写好，收件人里却多了一位外部合作伙伴。
+
+我会在发送前单独标出外部地址，让用户决定是否移除。收件人或附件有变化，就重新展示最终版本。上一次确认只对上一次的内容有效。
+
+</details>
+
+---
+
+**你会让 AI 做到哪一步？**　[soosdsgzc@mail.grokbot.com](mailto:soosdsgzc@mail.grokbot.com)
