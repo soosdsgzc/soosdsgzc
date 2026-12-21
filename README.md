@@ -1,8 +1,8 @@
 <p align="center">
-  <picture><img src="assets/zhicheng.svg" width="1060" alt="Hi，我是龚志诚，AI 产品经理。AI 能做，就该让它做吗？"></picture>
+  <a href="https://soosdsgzc.github.io/"><picture><img src="assets/welcome.svg" width="1060" alt="嗨，欢迎来逛逛！ Hey, take a look around!"></picture></a>
 </p>
 
-你好，我是 **龚志诚**，一名 **AI 产品经理**。做产品时，我喜欢先问一句「如果 AI 猜错了呢？」
+做产品时，我喜欢先问一句 **「如果 AI 猜错了呢？」**
 
 一条答错的规则、一件派错的待办、一封发错的邮件，留给人补救的机会完全不同。我把这些问题做成小原型，试试 AI 可以走到哪一步，哪一步该交还给人。
 
@@ -15,6 +15,8 @@
 
 我会把两段原文和生效日期放在答案旁边。能确认新版已生效，就告诉用户该找管理员。缺少生效依据时，直接指出分歧，让人知道还要查什么。
 
+[试试知识库问答 ↗](https://soosdsgzc.github.io/#/project/search)
+
 </details>
 
 <details>
@@ -23,6 +25,8 @@
 > 「访谈记录我可以看看，谁来整理还得再定。」
 
 我会保留原话，把「整理访谈记录」放进待确认区，负责人留空。换成「我来整理，周五下班前发」，再填入发言人和时间，留给参会人核对。
+
+[试试会议助手 ↗](https://soosdsgzc.github.io/#/project/meeting/intent)
 
 </details>
 
@@ -33,8 +37,11 @@
 
 我会在发送前单独标出外部地址，让用户决定是否移除。收件人或附件有变化，就重新展示最终版本。上一次确认只对上一次的内容有效。
 
+[模拟发送周报 ↗](https://soosdsgzc.github.io/#/project/agent)
+
 </details>
 
 ---
 
-**你会让 AI 做到哪一步？**　[soosdsgzc@mail.grokbot.com](mailto:soosdsgzc@mail.grokbot.com)
+**个人网站**　[soosdsgzc.github.io](https://soosdsgzc.github.io/)<br>
+**联系邮箱**　[soosdsgzc@mail.grokbot.com](mailto:soosdsgzc@mail.grokbot.com)
