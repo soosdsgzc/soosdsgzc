@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">PuppyOS 终端欢迎页 — 龚志诚的 GitHub</title>
+  <desc id="desc">一个暖色终端窗口，依次显示小狗就位、加载完成、whoami 和欢迎语。</desc>
+  <style>
+    :root { color-scheme: light; }
+    .mono { font-family: "SFMono-Regular", "Cascadia Code", Menlo, Monaco, Consolas, "PingFang SC", "Microsoft YaHei", monospace; }
+    .window { fill: #fcfaf6; stroke: #e6dacc; stroke-width: 2; }
+    .bar { fill: #f5eee5; }
+    .divider { stroke: #e6dacc; stroke-width: 1; }
+    .titlebar { fill: #948273; font-size: 12px; letter-spacing: 0.7px; }
+    .badge { fill: #efe3d5; }
+    .badge-dot { fill: #75916c; }
+    .badge-text { fill: #89664e; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+    .title { fill: #3f3832; font-size: 18px; font-weight: 700; letter-spacing: 0.2px; }
+    .body { fill: #62584e; font-size: 16px; }
+    .prompt { fill: #b3734b; font-size: 16px; font-weight: 700; }
+    .cmd { fill: #4e443b; }
+    .ok { fill: #708b66; font-weight: 700; }
+    .ready { fill: #b3734b; font-size: 15px; font-weight: 700; letter-spacing: 1.4px; }
+    .cta { fill: #796a5d; font-size: 14px; letter-spacing: 1.7px; }
+    .arrow { fill: #b3734b; font-size: 22px; }
+    .cursor { fill: #b3734b; animation: blink 0.9s steps(1) infinite; }
+    .line { opacity: 0; animation: reveal 9.2s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .cta { opacity: 0; animation: cta 9.2s ease-in-out infinite; }
+    .arrow { opacity: 0; animation: arrow 1.3s ease-in-out infinite; animation-delay: 5.1s; }
+    .l1 { animation-delay: 0.12s; }
+    .l2 { animation-delay: 0.45s; }
+    .l3 { animation-delay: 0.78s; }
+    .l4 { animation-delay: 1.11s; }
+    .l5 { animation-delay: 1.58s; }
+    .l6 { animation-delay: 1.91s; }
+    .l7 { animation-delay: 2.38s; }
+    .l8 { animation-delay: 2.71s; }
+    .l9 { animation-delay: 3.02s; }
+    @keyframes reveal {
+      0%, 5% { opacity: 0; transform: translateY(5px); }
+      11%, 82% { opacity: 1; transform: translateY(0); }
+      92%, 100% { opacity: 0; transform: translateY(-2px); }
+    }
+    @keyframes cta {
+      0%, 57% { opacity: 0; }
+      64%, 84% { opacity: 1; }
+      92%, 100% { opacity: 0; }
+    }
+    @keyframes arrow {
+      0%, 100% { opacity: 0.35; transform: translateY(0); }
+      50% { opacity: 1; transform: translateY(5px); }
+    }
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      49%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .cta, .arrow, .cursor { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+
+  <rect class="window" x="1" y="1" width="998" height="518" rx="20"/>
+  <path class="bar" d="M21 2h958a20 20 0 0 1 20 20v30H1V22A20 20 0 0 1 21 2z"/>
+  <line class="divider" x1="1" y1="52" x2="999" y2="52"/>
+
+  <circle cx="26" cy="27" r="6.5" fill="#e4877f"/>
+  <circle cx="49" cy="27" r="6.5" fill="#e7b665"/>
+  <circle cx="72" cy="27" r="6.5" fill="#96b88e"/>
+
+  <text class="mono titlebar" x="500" y="31" text-anchor="middle">gong@github — soosdsgzc — PuppyOS 1.0</text>
+
+  <g>
+    <rect class="badge" x="862" y="14" width="124" height="26" rx="13"/>
+    <circle class="badge-dot" cx="878" cy="27" r="3.5"/>
+    <text class="mono badge-text" x="889" y="31">PUPPY ONLINE</text>
+  </g>
+
+  <g transform="translate(881 145) rotate(17)" fill="#f1e5d8" opacity="0.85">
+    <path d="M-32 8C-32 -10 -15 -17 0 -17S32 -10 32 8C32 22 18 30 0 30S-32 22 -32 8Z"/>
+    <ellipse cx="-35" cy="-21" rx="10" ry="14" transform="rotate(-28 -35 -21)"/>
+    <ellipse cx="-12" cy="-37" rx="10" ry="15" transform="rotate(-8 -12 -37)"/>
+    <ellipse cx="14" cy="-37" rx="10" ry="15" transform="rotate(8 14 -37)"/>
+    <ellipse cx="36" cy="-21" rx="10" ry="14" transform="rotate(28 36 -21)"/>
+  </g>
+
+  <text class="mono title line l1" x="54" y="96">PuppyOS v1.0 — 小狗先来打个招呼</text>
+
+  <text class="mono body line l2" x="54" y="133">[ <tspan class="ok">OK</tspan> ] 探头小狗已就位</text>
+  <text class="mono body line l3" x="54" y="166">[ <tspan class="ok">OK</tspan> ] 好奇心模块加载完成</text>
+  <text class="mono body line l4" x="54" y="199">[ <tspan class="ok">OK</tspan> ] 欢迎页面初始化完成</text>
+
+  <text class="mono prompt line l5" x="54" y="251">gong@github ~ % <tspan class="cmd">whoami</tspan></text>
+  <text class="mono body line l6" x="54" y="284">龚志诚 · @soosdsgzc</text>
+
+  <text class="mono prompt line l7" x="54" y="334">gong@github ~ % <tspan class="cmd">cat hello.txt</tspan></text>
+  <text class="mono body line l8" x="54" y="367">你好，很高兴在这里遇见你。</text>
+
+  <text class="mono ready line l9" x="54" y="417">READY TO EXPLORE</text>
+  <text class="mono cta" x="500" y="462" text-anchor="middle">WELCOME TO MY GITHUB · SOOSDSGZC</text>
+  <text class="mono arrow" x="500" y="497" text-anchor="middle">↓</text>
+</svg>
