@@ -5,7 +5,7 @@
 # Hi, I'm Gong ZhiCheng 👋
 
 <p align="center">
-  <img src="assets/profile-terminal.svg?v=2" width="1000" alt="PuppyOS 终端欢迎页：欢迎来到龚志诚的 GitHub">
+  <img src="assets/puppy-terminal.svg" width="1000" alt="PuppyOS 终端欢迎页：欢迎来到龚志诚的 GitHub">
 </p>
 
 <p align="center"><sub>小狗先来打个招呼，欢迎来到我的 GitHub。</sub></p>
