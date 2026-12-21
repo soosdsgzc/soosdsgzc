@@ -6,7 +6,7 @@
 
 学习工具 · 资料整理 · 公开精简版 · 纯 Markdown
 
-[下载 ZIP](https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/make-notes.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回主页](../../README.md)
+[下载 ZIP](https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/make-notes.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回主页](https://github.com/soosdsgzc)
 
 </div>
 

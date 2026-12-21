@@ -6,13 +6,13 @@
 
 AI 产品 · 评测设计 · 公开精简版 · 纯 Markdown
 
-[下载 ZIP](https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/evaluate-models.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回主页](../../README.md)
+[下载 ZIP](https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/evaluate-models.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回主页](https://github.com/soosdsgzc)
 
 </div>
 
 ## 什么时候用
 
-适合选型前设计题库、上线前检查高风险错误，或改动提示词后做回归。只拿到需求时可以先出评测方案；有真实输出时可以复核每一题。
+适合选型前设计题库、上线前检查高风险错误，或改动提示词后做回归。只拿到需求时可以先出评测方案。有真实输出时可以复核每一题。
 
 ## 复制这段试试
 

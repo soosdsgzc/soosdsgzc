@@ -6,7 +6,7 @@
 
 设计工具 · 页面交互 · 公开精简版 · 纯 Markdown
 
-[下载 ZIP](https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/illustrated-scene-design.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回主页](../../README.md)
+[下载 ZIP](https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/illustrated-scene-design.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回主页](https://github.com/soosdsgzc)
 
 </div>
 

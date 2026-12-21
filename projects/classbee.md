@@ -6,7 +6,7 @@
 
 团队项目 · 全流程参与 · 中小学教师学情分析
 
-[项目仓库](https://github.com/class-bee/ClassBee) · [使用说明](https://github.com/class-bee/ClassBee#readme) · [版本记录](https://github.com/class-bee/ClassBee/releases) · [返回主页](../README.md)
+[项目仓库](https://github.com/class-bee/ClassBee) · [使用说明](https://github.com/class-bee/ClassBee#readme) · [版本记录](https://github.com/class-bee/ClassBee/releases) · [返回主页](https://github.com/soosdsgzc)
 
 <img width="710" src="../assets/projects/classbee.png" alt="ClassBee 标识和试卷、统计、课堂讲解三幅项目插画">
 
@@ -51,7 +51,7 @@ cd ClassBee
 | 启动本机工作台 | Python 3.9 或以上，默认地址为 `http://127.0.0.1:8765` |
 | 完整试卷识别 | macOS、Xcode Command Line Tools 和端侧识别组件 |
 
-**一定要接在线模型吗？** 可以先用内置示例。部分题型有本地规则；如需在线能力，应先核对将发送的内容和授权范围。
+**一定要接在线模型吗？** 可以先用内置示例。部分题型有本地规则。如需在线能力，应先核对将发送的内容和授权范围。
 
 **如何保护学生资料？** 公开演示请用示例班和模拟试卷。不要把真实名单、手写卷面和本地档案提交到公开仓库。
 

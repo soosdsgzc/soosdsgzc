@@ -13,15 +13,15 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/yunfan.md"><img width="480" src="assets/projects/yunfan.png" alt="云帆 Work 3.0"></a><br><a href="projects/yunfan.md"><strong>云帆 Work 3.0</strong></a><br>把出差需求整理成申请草稿，查制度、补信息，提交前由本人确认。
+<a href="projects/yunfan.md"><img width="480" src="assets/projects/yunfan.png" alt="云帆 Work 3.0"></a><br><a href="projects/yunfan.md"><strong>云帆 Work 3.0</strong></a><br>查制度、拟出差申请，提交前由本人确认。
 </td>
 <td width="50%" valign="top">
-<a href="projects/classbee.md"><img width="480" src="assets/projects/classbee.png" alt="ClassBee · 伴学"></a><br><a href="projects/classbee.md"><strong>ClassBee · 伴学</strong></a> · <a href="https://github.com/class-bee/ClassBee">仓库</a><br>从批改卷定位共性错题，追踪学生的知识点变化。团队项目，全流程参与。
+<a href="projects/classbee.md"><img width="480" src="assets/projects/classbee.png" alt="ClassBee · 伴学"></a><br><a href="projects/classbee.md"><strong>ClassBee</strong></a> · <a href="https://github.com/class-bee/ClassBee">仓库</a><br>从批改卷找出全班常错的题，追踪学习进展。
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/qingye.md"><img width="480" src="assets/projects/field.png" alt="晴野方块"></a><br><a href="projects/qingye.md"><strong>晴野方块</strong></a> · <a href="https://soosdsgzc.github.io/qingye/">试玩</a><br>单人 3D 沙盒。带上伙伴探索浮岛，采集、合成，搭一间自己的小屋。
+<a href="projects/qingye.md"><img width="480" src="assets/projects/field.png" alt="晴野方块"></a><br><a href="projects/qingye.md"><strong>晴野方块</strong></a> · <a href="https://soosdsgzc.github.io/qingye/">试玩</a><br>探索浮岛、采集材料，亲手搭一间小屋。
 </td>
 <td width="50%" valign="top">
 <picture><img width="480" src="assets/projects/evaluation.png" alt="评测台"></picture><br><strong>评测台</strong><br>迭代中。
@@ -31,11 +31,12 @@
 
 ## <picture><img src="assets/skills.svg" width="27" align="absmiddle" alt=""></picture> Skills
 
-| Skill | 可以用来做什么 |
-| --- | --- |
-| [**模型选型与评测**](skills/evaluate-models/README.md) | 把业务风险写成测试题，按证据复核模型表现。 |
-| [**制作笔记**](skills/make-notes/README.md) | 合并课件、转写和随手记，生成离线 HTML 讲义。 |
-| [**插画场景设计**](skills/illustrated-scene-design/README.md) | 设计场景热点、手机布局和从详情返回的交互。 |
+<table>
+<tr><th align="left" width="220">Skill</th><th align="left" width="520">使用场景</th><th width="94">下载</th></tr>
+<tr><td><a href="skills/evaluate-models/README.md"><strong>模型选型与评测</strong></a></td><td>把业务风险写成测试题，按证据复核模型表现。</td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/evaluate-models.zip">ZIP</a></td></tr>
+<tr><td><a href="skills/make-notes/README.md"><strong>制作笔记</strong></a></td><td>合并课件、转写和随手记，生成离线 HTML 讲义。</td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/make-notes.zip">ZIP</a></td></tr>
+<tr><td><a href="skills/illustrated-scene-design/README.md"><strong>插画场景设计</strong></a></td><td>设计场景热点、手机布局和从详情返回的交互。</td><td align="center"><a href="https://github.com/soosdsgzc/soosdsgzc/raw/refs/heads/main/downloads/illustrated-scene-design.zip">ZIP</a></td></tr>
+</table>
 
 ## <picture><img src="assets/pencil.svg" width="27" align="absmiddle" alt=""></picture> 写作
 

@@ -6,7 +6,7 @@
 
 单人 3D 沙盒 · 电脑键盘与鼠标 · 本地存档
 
-[在线试玩](https://soosdsgzc.github.io/qingye/) · [下载单文件版](https://github.com/soosdsgzc/soosdsgzc.github.io/raw/refs/heads/main/qingye/index.html) · [返回主页](../README.md)
+[在线试玩](https://soosdsgzc.github.io/qingye/) · [下载单文件版](https://github.com/soosdsgzc/soosdsgzc.github.io/raw/refs/heads/main/qingye/index.html) · [返回主页](https://github.com/soosdsgzc)
 
 <a href="https://soosdsgzc.github.io/qingye/"><img width="710" src="../assets/projects/field.png" alt="晴野方块实机主菜单，浮岛上有一座红顶小屋"></a>
 
