@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="assets/puppy-peek.gif" width="320" alt="一只上下浮动、眨眼和吐舌头的垂耳小狗">
-</p>
-
-# Hi, I'm Gong ZhiCheng 👋
+# Hi, I'm Gong ZhiCheng <img src="assets/puppy-peek.gif" width="84" alt="一只上下浮动、眨眼和吐舌头的垂耳小狗">
 
 <p align="center">
   <img src="assets/puppy-terminal.svg" width="1000" alt="PuppyOS 终端欢迎页：欢迎来到龚志诚的 GitHub">
