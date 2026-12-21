@@ -3,20 +3,20 @@
 </p>
 
 <p align="center">
-  <a href="https://soosdsgzc.github.io/" title="soosdsgzc.github.io"><picture><img src="assets/web.svg" width="24" align="absmiddle" alt=""></picture>&nbsp;<strong>个人网站</strong></a>
-  &nbsp;·&nbsp;
-  <picture><img src="assets/wechat.svg" width="24" align="absmiddle" alt=""></picture>&nbsp;<strong>公众号</strong>
-  &nbsp;·&nbsp;
-  <a href="mailto:soosdsgzc@mail.grokbot.com" title="soosdsgzc@mail.grokbot.com"><picture><img src="assets/mail.svg" width="24" align="absmiddle" alt=""></picture>&nbsp;<strong>邮箱</strong></a>
+  <a href="https://soosdsgzc.github.io/" title="soosdsgzc.github.io"><picture><img src="assets/web.svg" width="22" align="absmiddle" alt=""></picture>&nbsp;<strong>个人网站</strong></a>
+  ·
+  <picture><img src="assets/wechat.svg" width="22" align="absmiddle" alt=""></picture>&nbsp;<strong>公众号</strong>
+  ·
+  <a href="mailto:soosdsgzc@mail.grokbot.com" title="soosdsgzc@mail.grokbot.com"><picture><img src="assets/mail.svg" width="22" align="absmiddle" alt=""></picture>&nbsp;<strong>邮箱</strong></a>
 </p>
 
 ## <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 精选项目
 
-<picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[知识库问答](https://soosdsgzc.github.io/#/project/search)**<br>切换手册版本，查看 AI 给出答案时引用了哪条规定。
+<picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[知识库问答](https://soosdsgzc.github.io/#/project/search)**<br>切换手册版本，核对答案引用的原文。
 
-<picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[AI 会议助手](https://soosdsgzc.github.io/#/project/meeting/intent)**<br>「我可以看看」和「我来整理」，哪句算接下任务？
+<picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[AI 会议助手](https://soosdsgzc.github.io/#/project/meeting/intent)**<br>「我可以看看」算接下任务了吗？
 
-<picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[邮件智能体](https://soosdsgzc.github.io/#/project/agent)**<br>模拟发送周报，检查外部收件人和遗漏的附件。
+<picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[邮件智能体](https://soosdsgzc.github.io/#/project/agent)**<br>发周报前，检查外部收件人和附件。
 
 ## <picture><img src="assets/pencil.svg" width="26" align="absmiddle" alt=""></picture> 产品笔记
 
