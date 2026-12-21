@@ -14,22 +14,22 @@
   <tr><th align="left" width="210">项目</th><th align="left" width="424">做什么</th><th align="center" width="200">动态</th></tr>
   <tr>
     <td><a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="23" align="absmiddle" alt=""></picture> <strong>云帆 Work</strong></a></td>
-    <td>从一句话生成出差申请，提交前核对预算。 <a href="https://soosdsgzc.github.io/yunfan-work/">体验</a></td>
+    <td>从行程生成出差申请，核对预算。 <a href="https://soosdsgzc.github.io/yunfan-work/">体验</a></td>
     <td align="center"><a href="https://github.com/soosdsgzc/yunfan-work/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/soosdsgzc/yunfan-work?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/yunfan-work?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/soosdsgzc/yunfan-work/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/yunfan-work?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
   </tr>
   <tr>
     <td><a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="23" align="absmiddle" alt=""></picture> <strong>ClassBee</strong></a></td>
-    <td>帮老师复核试卷，找出全班常错的题。 <a href="https://github.com/class-bee/ClassBee">仓库</a></td>
+    <td>复核试卷，找出全班常错的题。 <a href="https://github.com/class-bee/ClassBee">仓库</a></td>
     <td align="center"><a href="https://github.com/class-bee/ClassBee/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/class-bee/ClassBee?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/class-bee/ClassBee?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/class-bee/ClassBee/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/class-bee/ClassBee?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="23" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a></td>
-    <td>探索浮岛，采集材料，和伙伴一起盖房。 <a href="https://soosdsgzc.github.io/qingye/">试玩</a></td>
+    <td>在浮岛采集材料，动手搭小屋。 <a href="https://soosdsgzc.github.io/qingye/">试玩</a></td>
     <td align="center"><a href="https://github.com/soosdsgzc/sunnyfield-blocks/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/soosdsgzc/sunnyfield-blocks/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="23" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a></td>
-    <td>把需求拆成测试题，逐题对比版本表现。 <a href="https://soosdsgzc.github.io/spectrum-eval/">体验</a></td>
+    <td>逐题对比版本，找出失败原因。 <a href="https://soosdsgzc.github.io/spectrum-eval/">体验</a></td>
     <td align="center"><a href="https://github.com/soosdsgzc/spectrum-eval/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/soosdsgzc/spectrum-eval?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/spectrum-eval?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/soosdsgzc/spectrum-eval/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/spectrum-eval?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
   </tr>
 </table>
