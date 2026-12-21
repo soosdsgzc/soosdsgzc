@@ -9,7 +9,7 @@
 ### <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 产品实验室
 
 <details>
-<summary><picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>　<strong>知识库问答</strong>　两版手册说法相反，该信哪一版？</summary>
+<summary><picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>知识库问答</strong>　新旧手册冲突，信谁？</summary>
 
 > 旧手册说项目创建者可以恢复归档项目，新手册说只有管理员可以。
 
@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary><picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>　<strong>AI 会议助手</strong>　说了「我可以看看」，就算接下任务了吗？</summary>
+<summary><picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>AI 会议助手</strong>　「我看看」算承诺吗？</summary>
 
 > 「访谈记录我可以看看，谁来整理还得再定。」
 
@@ -27,7 +27,7 @@
 </details>
 
 <details>
-<summary><picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>　<strong>邮件智能体</strong>　写好了周报，可以直接发出去吗？</summary>
+<summary><picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>邮件智能体</strong>　周报写完就能发吗？</summary>
 
 > 草稿已经写好，收件人里却多了一位外部合作伙伴。
 
