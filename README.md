@@ -2,46 +2,39 @@
   <a href="https://soosdsgzc.github.io/"><picture><img src="assets/welcome.svg" width="1060" alt="嗨，欢迎来逛逛！ Hey, take a look around!"></picture></a>
 </p>
 
-做产品时，我喜欢先问一句 **「如果 AI 猜错了呢？」**
+<p align="center">
+  <a href="https://soosdsgzc.github.io/" title="soosdsgzc.github.io"><picture><img src="assets/web.svg" width="24" align="absmiddle" alt=""></picture>&nbsp;<strong>个人网站</strong></a>
+  &nbsp;·&nbsp;
+  <picture><img src="assets/wechat.svg" width="24" align="absmiddle" alt=""></picture>&nbsp;<strong>公众号</strong>
+  &nbsp;·&nbsp;
+  <a href="mailto:soosdsgzc@mail.grokbot.com" title="soosdsgzc@mail.grokbot.com"><picture><img src="assets/mail.svg" width="24" align="absmiddle" alt=""></picture>&nbsp;<strong>邮箱</strong></a>
+</p>
 
-一条答错的规则、一件派错的待办、一封发错的邮件，留给人补救的机会完全不同。我把这些问题做成小原型，试试 AI 可以走到哪一步，哪一步该交还给人。
+## <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 精选项目
 
-### <picture><img src="assets/lab.svg" width="28" align="absmiddle" alt=""></picture> 产品实验室
+<picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[知识库问答](https://soosdsgzc.github.io/#/project/search)**<br>切换手册版本，查看 AI 给出答案时引用了哪条规定。
 
-<details>
-<summary><picture><img src="assets/search.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>知识库问答</strong>　新旧手册冲突，信谁？</summary>
+<picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[AI 会议助手](https://soosdsgzc.github.io/#/project/meeting/intent)**<br>「我可以看看」和「我来整理」，哪句算接下任务？
 
-> 旧手册说项目创建者可以恢复归档项目，新手册说只有管理员可以。
+<picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>&nbsp; **[邮件智能体](https://soosdsgzc.github.io/#/project/agent)**<br>模拟发送周报，检查外部收件人和遗漏的附件。
 
-我会把两段原文和生效日期放在答案旁边。能确认新版已生效，就告诉用户该找管理员。缺少生效依据时，直接指出分歧，让人知道还要查什么。
+## <picture><img src="assets/pencil.svg" width="26" align="absmiddle" alt=""></picture> 产品笔记
 
-[试试知识库问答 ↗](https://soosdsgzc.github.io/#/project/search)
+- [什么时候值得加一个 AI 入口？](https://soosdsgzc.github.io/#note-ai-entry)
+- [给知识库出一套「答不上来」的题](https://soosdsgzc.github.io/#note-evidence)
+- [工作流中，哪一步需要人确认？](https://soosdsgzc.github.io/#note-confirmation)
 
-</details>
-
-<details>
-<summary><picture><img src="assets/meeting.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>AI 会议助手</strong>　「我看看」算承诺吗？</summary>
-
-> 「访谈记录我可以看看，谁来整理还得再定。」
-
-我会保留原话，把「整理访谈记录」放进待确认区，负责人留空。换成「我来整理，周五下班前发」，再填入发言人和时间，留给参会人核对。
-
-[试试会议助手 ↗](https://soosdsgzc.github.io/#/project/meeting/intent)
-
-</details>
+[关于我 ↗](https://soosdsgzc.github.io/#about)　·　[个人网站源码 ↗](https://github.com/soosdsgzc/soosdsgzc.github.io)
 
 <details>
-<summary><picture><img src="assets/agent.svg" width="21" align="absmiddle" alt=""></picture>&nbsp;&nbsp;<strong>邮件智能体</strong>　周报写完就能发吗？</summary>
+<summary><strong>English</strong></summary>
 
-> 草稿已经写好，收件人里却多了一位外部合作伙伴。
+### Featured prototypes
 
-我会在发送前单独标出外部地址，让用户决定是否移除。收件人或附件有变化，就重新展示最终版本。上一次确认只对上一次的内容有效。
+- [Knowledge base Q&A](https://soosdsgzc.github.io/#/project/search) — Compare answers when two versions of a manual disagree.
+- [Meeting assistant](https://soosdsgzc.github.io/#/project/meeting/intent) — Does “I can take a look” mean someone has accepted a task?
+- [Email agent](https://soosdsgzc.github.io/#/project/agent) — See what happens when an external recipient is added before sending.
 
-[模拟发送周报 ↗](https://soosdsgzc.github.io/#/project/agent)
+[Product notes in Chinese](https://soosdsgzc.github.io/#notes) · [About me](https://soosdsgzc.github.io/#about)
 
 </details>
-
----
-
-**个人网站**　[soosdsgzc.github.io](https://soosdsgzc.github.io/)<br>
-**联系邮箱**　[soosdsgzc@mail.grokbot.com](mailto:soosdsgzc@mail.grokbot.com)
