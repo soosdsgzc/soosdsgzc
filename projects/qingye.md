@@ -4,7 +4,8 @@
 
 # 晴野方块 · 什么时候该把任务收起来？
 
-**产品复盘**　·　[电脑试玩 ↗](https://soosdsgzc.github.io/qingye/?v=00232cc86f01)　·　[项目说明](https://github.com/soosdsgzc/sunnyfield-blocks#readme)　·　[技术实现](https://github.com/soosdsgzc/sunnyfield-blocks/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/sunnyfield-blocks/blob/main/docs/verification.md)
+**产品复盘**　·　[电脑试玩 ↗](https://soosdsgzc.github.io/qingye/?v=00232cc86f01)　·　[项目说明](https://github.com/soosdsgzc/sunnyfield-blocks#readme)　·　[技术实现](https://github.com/soosdsgzc/sunnyfield-blocks/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/sunnyfield-blocks/blob/main/docs/verification.md)<br>
+<sub>项目更新于 2026-12-27 19:55（北京时间）</sub>
 
 </div>
 
@@ -35,7 +36,7 @@
 
 程序根据种子和地形版本恢复基础地形，再把玩家改动放回原来的坐标。旧存档升级时保留原有地形规则。想验证这一点，可以在区块边界搭一面墙，记下背包数量，保存、重开并从备份导入，检查墙两侧和物品。
 
-[12 月 26 日发布版](https://github.com/soosdsgzc/sunnyfield-blocks/releases/tag/qingye-20261226) · [常用操作](https://github.com/soosdsgzc/sunnyfield-blocks#常用操作) · [真实导入结果](https://raw.githubusercontent.com/soosdsgzc/sunnyfield-blocks/main/docs/import.png)
+[12 月 26 日版](https://github.com/soosdsgzc/sunnyfield-blocks/releases/tag/qingye-20261226) · [常用操作](https://github.com/soosdsgzc/sunnyfield-blocks#常用操作) · [真实导入结果](https://raw.githubusercontent.com/soosdsgzc/sunnyfield-blocks/main/docs/import.png)
 
 当前版本面向电脑键鼠，单人本地游玩。浏览器之间没有云存档同步。
 

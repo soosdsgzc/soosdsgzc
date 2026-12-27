@@ -4,7 +4,8 @@
 
 # 云帆 Work · 用户只改了 20 元，为什么还要再确认？
 
-**产品复盘**　·　[试用工作台 ↗](https://soosdsgzc.github.io/yunfan-work/)　·　[项目说明](https://github.com/soosdsgzc/yunfan-work#readme)　·　[技术实现](https://github.com/soosdsgzc/yunfan-work/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/yunfan-work/blob/main/docs/verification.md)
+**产品复盘**　·　[试用工作台 ↗](https://soosdsgzc.github.io/yunfan-work/)　·　[项目说明](https://github.com/soosdsgzc/yunfan-work#readme)　·　[技术实现](https://github.com/soosdsgzc/yunfan-work/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/yunfan-work/blob/main/docs/verification.md)<br>
+<sub>项目更新于 2026-12-27 19:30（北京时间）</sub>
 
 </div>
 

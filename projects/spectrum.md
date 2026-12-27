@@ -4,7 +4,8 @@
 
 # 光谱评测台 · 总分涨了，我先打开哪两条答卷？
 
-**产品复盘**　·　[对比两版答卷 ↗](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare)　·　[项目说明](https://github.com/soosdsgzc/spectrum-eval#readme)　·　[技术实现](https://github.com/soosdsgzc/spectrum-eval/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/spectrum-eval/blob/main/docs/verification.md)
+**产品复盘**　·　[对比两版答卷 ↗](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare)　·　[项目说明](https://github.com/soosdsgzc/spectrum-eval#readme)　·　[技术实现](https://github.com/soosdsgzc/spectrum-eval/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/spectrum-eval/blob/main/docs/verification.md)<br>
+<sub>项目更新于 2026-12-21 21:51（北京时间）</sub>
 
 </div>
 

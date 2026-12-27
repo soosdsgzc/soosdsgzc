@@ -6,7 +6,8 @@
 
 **教师工作台里有一张满分卷，为什么还要复核？**
 
-<img src="../assets/projects/classbee-stack.svg" width="428" alt="UI v24 · HTML · JavaScript · 6 samples">
+<img src="../assets/projects/classbee-stack.svg" width="428" alt="UI v24 · HTML · JavaScript · 6 samples"><br>
+<sub>项目更新于 2026-12-18 16:09（北京时间）</sub>
 
 **[体验六份示例卷 ↗](https://soosdsgzc.github.io/classbee/#sample)** · [工作流程](#工作流程) · [设计取舍](#设计取舍)<br>
 [技术实现](#技术实现) · [快速开始](#快速开始) · [团队发布版](https://github.com/class-bee/ClassBee/releases/tag/classbee-ui-v24)

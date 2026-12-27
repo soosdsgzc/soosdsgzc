@@ -4,7 +4,8 @@
 
 # 氢研 · 看到 6/9，我应该等，还是点继续？
 
-**产品复盘**　·　[从第七章继续 ↗](https://soosdsgzc.github.io/hydrogen-report/?report=erdos)　·　[项目说明](https://github.com/soosdsgzc/hydrogen-report#readme)　·　[技术实现](https://github.com/soosdsgzc/hydrogen-report/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/hydrogen-report/blob/main/docs/verification.md)
+**产品复盘**　·　[从第七章继续 ↗](https://soosdsgzc.github.io/hydrogen-report/?report=erdos)　·　[项目说明](https://github.com/soosdsgzc/hydrogen-report#readme)　·　[技术实现](https://github.com/soosdsgzc/hydrogen-report/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/hydrogen-report/blob/main/docs/verification.md)<br>
+<sub>项目更新于 2026-12-27 20:12（北京时间）</sub>
 
 </div>
 
