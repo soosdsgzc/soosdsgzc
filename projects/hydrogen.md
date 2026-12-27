@@ -1,35 +1,39 @@
 <div align="center">
 
-<img src="../assets/logos/hydrogen.svg" width="62" alt="氢研">
+<img alt="氢研 · 氢能可研报告工作台" src="../assets/logos/hydrogen.svg" width="60">
 
-# 氢研
+# 氢研 · 看到 6/9，我应该等，还是点继续？
 
-**九章报告写完了六章。关掉报告页，下一次能从第七章继续吗？**
-
-[打开工作台](https://soosdsgzc.github.io/hydrogen-report/) · [从第七章继续](https://soosdsgzc.github.io/hydrogen-report/?report=erdos) · [演示版源码](https://github.com/soosdsgzc/hydrogen-report) · [返回主页](https://github.com/soosdsgzc)
-
-<a href="https://soosdsgzc.github.io/hydrogen-report/"><img src="https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/workspace.png" width="800" alt="氢研工作台，最近一份示例报告显示已完成六章"></a>
+**产品复盘**　·　[从第七章继续 ↗](https://soosdsgzc.github.io/hydrogen-report/?report=erdos)　·　[项目说明](https://github.com/soosdsgzc/hydrogen-report#readme)　·　[技术实现](https://github.com/soosdsgzc/hydrogen-report/blob/main/docs/architecture.md)　·　[验收记录](https://github.com/soosdsgzc/hydrogen-report/blob/main/docs/verification.md)
 
 </div>
 
-## 01　先看上次停在哪儿
 
-打开鄂尔多斯项目。进度条里有六段亮了，旁边显示「待继续」。点「继续生成剩余 3 章」，工作台会依次补上财务评价、风险分析与对策、结论与建议，已完成的六章原样保留。
+报告写到第六章，下次打开时，最先需要知道的是有没有任务还在运行，以及原来写好的内容会不会被重写。
 
-![从第七章开始续写的报告页](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/resume.png)
+![鄂尔多斯示例显示保留前六章，继续生成剩余三章](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/resume.png)
 
-## 02　换个项目，自己排大纲
+## 同一个进度，两个动作
 
-回工作台选择「氢能储运」，核对地点和日配送量。示例没提客户，界面留作「待补充」。生成大纲后，在第一章把「编制依据」拖到最上面，确认前还可以换标题、增删小节。确认后大纲锁定，开始逐章编排正文。
+如果第七章已经在生成，用户需要看见当前处理的是「财务评价」。如果没有任务在执行，工作台需要明确告诉用户已有六章完成，并提供「继续生成剩余 3 章」。只给一个百分比，会让人不知道接下来该做什么。
 
-![张家口绿氢储运中心的可编辑九章大纲](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/outline.png)
+![新建、续写与指定章节重做的流程](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/workflow.svg)
 
-## 03　带走一份 Word 工作稿
+## 把决定放在合适的时刻
 
-九章完成后可以下载带目录的 Word 文件。也可以从[东营综合加氢站示例](https://soosdsgzc.github.io/hydrogen-report/?report=dongying)直接导出，打开看看标题层级和正文。
+| 时刻 | 用户决定什么 | 页面如何回应 |
+| --- | --- | --- |
+| 新建 | 需求里的地点、路线和规模是否读对 | 没有提供的客户信息保留为待补充 |
+| 大纲确认前 | 如何组织九章、哪一节放在前面 | 可以修改标题、移动小节、先保存再确认 |
+| 正文生成中 | 是否需要等待或切回工作台 | 逐章显示进度，已有任务时阻止重复启动 |
+| 全文完成后 | 哪一章需要重做，何时交付 | 指定单章更新，九章齐全后提供 Word |
 
-![导出示例工作稿](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/export.png)
+## 我用文件验收最后一步
 
-公开版用虚构项目和浏览器本地模板演示流程，不调用模型。进度仅在当前标签页保留，关闭前请导出。回到工作台点右上角「研」，可以恢复内置示例。
+在大纲里把第一章的一个小节改名并移动位置，下载后直接在 Word 里找它。再对照续写前后的第六章，确认原文保留、后面按顺序接上三章。单纯出现下载提示还不足以说明文件可用。
 
-[看项目说明和源码](https://github.com/soosdsgzc/hydrogen-report)　·　[体验氢研](https://soosdsgzc.github.io/hydrogen-report/)
+[编辑大纲](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/outline.png) · [导出界面](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/export.png) · [下载鄂尔多斯示例工作稿](https://soosdsgzc.github.io/assets/work/hydrogen-sample.docx)
+
+公开版使用本地模板，文档只演示编制和交付流程。内容不用于工程论证或投资决策。
+
+[查看完整操作动图](https://raw.githubusercontent.com/soosdsgzc/hydrogen-report/main/docs/demo.gif) · [回到精选项目](../README.md)

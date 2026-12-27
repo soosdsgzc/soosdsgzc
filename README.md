@@ -12,27 +12,27 @@
 
 <p>
   <a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="22" align="absmiddle" alt=""></picture> <strong>云帆 Work 3.0</strong></a>&ensp;·&ensp;办公工作台&emsp;<a href="https://soosdsgzc.github.io/yunfan-work/" title="试用云帆工作台，核对预算或办理模拟报销">试用&nbsp;↗</a><br>
-  去上海两天，为什么只算一晚住宿？改一笔车费，核对新预算，再去「我的单据」看模拟回执。
+  上海出差两天，预算 1,120 元。把市内交通改成 100 元，重新核对，去「我的单据」找回执。
 </p>
 
 <p>
   <a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="22" align="absmiddle" alt=""></picture> <strong>ClassBee</strong></a>&ensp;·&ensp;试卷复核&emsp;<a href="https://soosdsgzc.github.io/classbee/#sample" title="用六份示例卷体验 ClassBee 复核流程">演示&nbsp;↗</a><br>
-  6 份卷子，哪两份值得多看一眼？先批量确认 4 份，再对照原卷复核剩下的 2 份。
+  满分卷为什么还要复核？录入 6 份示例卷，批量确认 4 份，再对照原卷核查另外 2 份。
 </p>
 
 <p>
   <a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="22" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a>&ensp;·&ensp;3D 沙盒&emsp;<a href="https://soosdsgzc.github.io/qingye/?v=00232cc86f01" title="电脑试玩 · 12 月 26 日版">试玩&nbsp;↗</a><br>
-  带着绒尾狐在湖边搭小屋。按「−」收起任务看日出，潜到湖底时记得留意左上角的氧气。建议用电脑试玩。
+  带上绒尾狐，在湖边盖间小屋。按「−」收起任务看日出，按 Esc 导出世界，换台电脑接着盖。
 </p>
 
 <p>
   <a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="22" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a>&ensp;·&ensp;版本对比&emsp;<a href="https://soosdsgzc.github.io/spectrum-eval/#report/after/compare" title="对照光谱的两版示例报告">试用&nbsp;↗</a><br>
-  同一组 12 道示例题，从答对 7 道到 10 道。点开「问题归因」，看看改去杭州后，助手为何还用上海的标准。
+  同一组 12 道示例题，从通过 7 道到 10 道。点开「问题归因」，看看改去杭州后，助手为什么还用上海标准。
 </p>
 
 <p>
   <a href="https://github.com/soosdsgzc/hydrogen-report"><picture><img src="assets/logos/hydrogen.svg" width="22" align="absmiddle" alt=""></picture> <strong>氢研</strong></a>&ensp;·&ensp;氢能可研报告&emsp;<a href="https://soosdsgzc.github.io/hydrogen-report/" title="打开氢研示例工作台，续写报告并导出 Word">演示&nbsp;↗</a><br>
-  九章报告写完六章，下次从哪儿接着写？打开鄂尔多斯示例，保留前六章，补完后三章，再导出 Word。
+  打开鄂尔多斯示例，保留已写完的六章，从第七章「财务评价」接着写，最后导出 Word 工作稿。
 </p>
 
 ## <picture><img src="assets/skills.svg" width="27" align="absmiddle" alt=""></picture> Skills
@@ -68,15 +68,15 @@
 ### Featured projects
 
 - [Yunfan Work 3.0](https://github.com/soosdsgzc/yunfan-work) · Office workspace [Try ↗](https://soosdsgzc.github.io/yunfan-work/)<br>
-  Edit a two-day travel budget, confirm the new total and find the simulated receipt in your workspace.
+  Cut the local fare to ¥100, confirm the new ¥1,100 budget and find the simulated receipt.
 - [ClassBee](projects/classbee.md) · Teacher workspace [Demo ↗](https://soosdsgzc.github.io/classbee/#sample)<br>
-  Batch-confirm four sample papers, then review the two flagged ones against the originals.
+  Review six sample papers and see why a perfect score can still need a second look.
 - [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) · 3D sandbox [Play ↗](https://soosdsgzc.github.io/qingye/?v=00232cc86f01)<br>
-  Build a lakeside cabin with your fox. Press minus to tuck away the task list, then dive and watch your oxygen. Best on desktop.
+  Build a cabin with your fox. Press minus to hide the task list and Esc to export your world. Desktop only.
 - [Spectrum](https://github.com/soosdsgzc/spectrum-eval) · Agent evaluation [Try ↗](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare)<br>
-  Compare two sample runs on 12 tasks and inspect the two failures that remain.
+  Compare 7 and 10 passes on the same 12 sample tasks. Check why the agent still applies Shanghai rules after a change of city.
 - [Hydrogen Reports](https://github.com/soosdsgzc/hydrogen-report) · Feasibility studies [Demo ↗](https://soosdsgzc.github.io/hydrogen-report/)<br>
-  Pick up the Ordos sample at chapter seven, finish the last three chapters and export a Word document.
+  Resume the Ordos sample at chapter seven, keep the first six chapters intact and export a Word draft.
 
 ### Skills
 
