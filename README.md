@@ -21,13 +21,18 @@
 </p>
 
 <p>
-  <a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="22" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a>&ensp;·&ensp;3D 沙盒&emsp;<a href="https://soosdsgzc.github.io/qingye/" title="用电脑试玩晴野方块">试玩&nbsp;↗</a><br>
-  带上绒尾狐，到湖边采木头、搭小屋。按「−」收起任务，留出视野看日出。建议用电脑键鼠玩。
+  <a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="22" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a>&ensp;·&ensp;3D 沙盒&emsp;<a href="https://soosdsgzc.github.io/qingye/?v=00232cc86f01" title="电脑试玩 · 12 月 26 日版">试玩&nbsp;↗</a><br>
+  带着绒尾狐在湖边搭小屋。按「−」收起任务看日出，潜到湖底时记得留意左上角的氧气。建议用电脑试玩。
 </p>
 
 <p>
   <a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="22" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a>&ensp;·&ensp;版本对比&emsp;<a href="https://soosdsgzc.github.io/spectrum-eval/#report/after/compare" title="对照光谱的两版示例报告">试用&nbsp;↗</a><br>
   同一组 12 道示例题，从答对 7 道到 10 道。点开「问题归因」，看看改去杭州后，助手为何还用上海的标准。
+</p>
+
+<p>
+  <a href="https://github.com/soosdsgzc/hydrogen-report"><picture><img src="assets/logos/hydrogen.svg" width="22" align="absmiddle" alt=""></picture> <strong>氢研</strong></a>&ensp;·&ensp;氢能可研报告&emsp;<a href="https://soosdsgzc.github.io/hydrogen-report/" title="打开氢研示例工作台，续写报告并导出 Word">演示&nbsp;↗</a><br>
+  九章报告写完六章，下次从哪儿接着写？打开鄂尔多斯示例，保留前六章，补完后三章，再导出 Word。
 </p>
 
 ## <picture><img src="assets/skills.svg" width="27" align="absmiddle" alt=""></picture> Skills
@@ -66,10 +71,12 @@
   Edit a two-day travel budget, confirm the new total and find the simulated receipt in your workspace.
 - [ClassBee](projects/classbee.md) · Teacher workspace [Demo ↗](https://soosdsgzc.github.io/classbee/#sample)<br>
   Batch-confirm four sample papers, then review the two flagged ones against the originals.
-- [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) · 3D sandbox [Play ↗](https://soosdsgzc.github.io/qingye/)<br>
-  Take a fox to the lakeshore and build a cabin. Press the minus key to hide the task list. Best with a keyboard and mouse.
+- [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) · 3D sandbox [Play ↗](https://soosdsgzc.github.io/qingye/?v=00232cc86f01)<br>
+  Build a lakeside cabin with your fox. Press minus to tuck away the task list, then dive and watch your oxygen. Best on desktop.
 - [Spectrum](https://github.com/soosdsgzc/spectrum-eval) · Agent evaluation [Try ↗](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare)<br>
   Compare two sample runs on 12 tasks and inspect the two failures that remain.
+- [Hydrogen Reports](https://github.com/soosdsgzc/hydrogen-report) · Feasibility studies [Demo ↗](https://soosdsgzc.github.io/hydrogen-report/)<br>
+  Pick up the Ordos sample at chapter seven, finish the last three chapters and export a Word document.
 
 ### Skills
 
