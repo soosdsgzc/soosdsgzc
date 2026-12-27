@@ -10,29 +10,25 @@
 
 ## <picture><img src="assets/lab.svg" width="27" align="absmiddle" alt=""></picture> 精选项目
 
-<table>
-  <tr><th align="left" width="210">项目</th><th align="left" width="424">做什么</th><th align="center" width="200">动态</th></tr>
-  <tr>
-    <td><a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="23" align="absmiddle" alt=""></picture> <strong>云帆 Work</strong></a></td>
-    <td>从行程生成出差申请，核对预算。 <a href="https://soosdsgzc.github.io/yunfan-work/">体验</a></td>
-    <td align="center"><a href="https://github.com/soosdsgzc/yunfan-work/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/soosdsgzc/yunfan-work?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/yunfan-work?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/soosdsgzc/yunfan-work/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/yunfan-work?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
-  </tr>
-  <tr>
-    <td><a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="23" align="absmiddle" alt=""></picture> <strong>ClassBee</strong></a></td>
-    <td>复核试卷，找出全班常错的题。 <a href="https://github.com/class-bee/ClassBee">仓库</a></td>
-    <td align="center"><a href="https://github.com/class-bee/ClassBee/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/class-bee/ClassBee?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/class-bee/ClassBee?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/class-bee/ClassBee/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/class-bee/ClassBee?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="23" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a></td>
-    <td>在浮岛采集材料，动手搭小屋。 <a href="https://soosdsgzc.github.io/qingye/">试玩</a></td>
-    <td align="center"><a href="https://github.com/soosdsgzc/sunnyfield-blocks/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/soosdsgzc/sunnyfield-blocks/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/sunnyfield-blocks?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="23" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a></td>
-    <td>逐题对比版本，找出失败原因。 <a href="https://soosdsgzc.github.io/spectrum-eval/">体验</a></td>
-    <td align="center"><a href="https://github.com/soosdsgzc/spectrum-eval/commits"><picture><source media="(max-width: 900px)" srcset="https://img.shields.io/github/last-commit/soosdsgzc/spectrum-eval?style=flat-square&amp;label="><img alt="更新" src="https://img.shields.io/github/last-commit/soosdsgzc/spectrum-eval?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0"></picture></a> <a href="https://github.com/soosdsgzc/spectrum-eval/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/soosdsgzc/spectrum-eval?style=flat-square&amp;label=%E2%98%85&amp;color=e5b642"></a></td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="22" align="absmiddle" alt=""></picture> <strong>云帆 Work 3.0</strong></a>&ensp;·&ensp;办公工作台&emsp;<a href="https://soosdsgzc.github.io/yunfan-work/" title="试用云帆工作台，核对预算或办理模拟报销">试用&nbsp;↗</a><br>
+  去上海两天，为什么只算一晚住宿？改一笔车费，核对新预算，再去「我的单据」看模拟回执。
+</p>
+
+<p>
+  <a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="22" align="absmiddle" alt=""></picture> <strong>ClassBee</strong></a>&ensp;·&ensp;试卷复核&emsp;<a href="https://soosdsgzc.github.io/classbee/#sample" title="用六份示例卷体验 ClassBee 复核流程">演示&nbsp;↗</a><br>
+  6 份卷子，哪两份值得多看一眼？先批量确认 4 份，再对照原卷复核剩下的 2 份。
+</p>
+
+<p>
+  <a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="22" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a>&ensp;·&ensp;3D 沙盒&emsp;<a href="https://soosdsgzc.github.io/qingye/" title="用电脑试玩晴野方块">试玩&nbsp;↗</a><br>
+  带上绒尾狐，到湖边采木头、搭小屋。按「−」收起任务，留出视野看日出。建议用电脑键鼠玩。
+</p>
+
+<p>
+  <a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="22" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a>&ensp;·&ensp;版本对比&emsp;<a href="https://soosdsgzc.github.io/spectrum-eval/#report/after/compare" title="对照光谱的两版示例报告">试用&nbsp;↗</a><br>
+  同一组 12 道示例题，从答对 7 道到 10 道。点开「问题归因」，看看改去杭州后，助手为何还用上海的标准。
+</p>
 
 ## <picture><img src="assets/skills.svg" width="27" align="absmiddle" alt=""></picture> Skills
 
@@ -66,10 +62,14 @@
 
 ### Featured projects
 
-- [Yunfan Work 3.0](https://github.com/soosdsgzc/yunfan-work) — Turn a travel request into a draft and review the budget before confirming. [Try the demo](https://soosdsgzc.github.io/yunfan-work/).
-- [ClassBee](projects/classbee.md) — Review flagged answer sheets and identify questions to revisit in class. [Team repository](https://github.com/class-bee/ClassBee).
-- [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) — Explore and build in a single-player 3D sandbox. [Play on desktop](https://soosdsgzc.github.io/qingye/).
-- [Spectrum](https://github.com/soosdsgzc/spectrum-eval) — Design Agent tests and compare releases using a shared set of cases. [Explore the sample report](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare).
+- [Yunfan Work 3.0](https://github.com/soosdsgzc/yunfan-work) · Office workspace [Try ↗](https://soosdsgzc.github.io/yunfan-work/)<br>
+  Edit a two-day travel budget, confirm the new total and find the simulated receipt in your workspace.
+- [ClassBee](projects/classbee.md) · Teacher workspace [Demo ↗](https://soosdsgzc.github.io/classbee/#sample)<br>
+  Batch-confirm four sample papers, then review the two flagged ones against the originals.
+- [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) · 3D sandbox [Play ↗](https://soosdsgzc.github.io/qingye/)<br>
+  Take a fox to the lakeshore and build a cabin. Press the minus key to hide the task list. Best with a keyboard and mouse.
+- [Spectrum](https://github.com/soosdsgzc/spectrum-eval) · Agent evaluation [Try ↗](https://soosdsgzc.github.io/spectrum-eval/#report/after/compare)<br>
+  Compare two sample runs on 12 tasks and inspect the two failures that remain.
 
 ### Skills
 

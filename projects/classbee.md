@@ -8,7 +8,7 @@
 
 团队项目　·　全流程参与　·　教师工作台 UI v24
 
-[下载离线演示 ZIP](https://raw.githubusercontent.com/class-bee/ClassBee/14d728ae036b584f8095b64f45a52691dac66876/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC/%E5%B0%8F%E4%BC%B4ClassBee-%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC.zip)　·　[版本说明](https://github.com/class-bee/ClassBee/releases/tag/classbee-ui-v24)　·　[团队仓库](https://github.com/class-bee/ClassBee)　·　[返回主页](https://github.com/soosdsgzc)
+[教师工作台](https://soosdsgzc.github.io/classbee/)　·　**[在线演示 ↗](https://soosdsgzc.github.io/classbee/#sample)**　·　[下载离线演示 ZIP](https://raw.githubusercontent.com/class-bee/ClassBee/14d728ae036b584f8095b64f45a52691dac66876/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC/%E5%B0%8F%E4%BC%B4ClassBee-%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC.zip)　·　[版本说明](https://github.com/class-bee/ClassBee/releases/tag/classbee-ui-v24)　·　[团队仓库](https://github.com/class-bee/ClassBee)　·　[返回主页](https://github.com/soosdsgzc)
 
 </div>
 
@@ -20,17 +20,19 @@
 
 ## 用六份示例卷试一次
 
-下载并解压上方 ZIP，在浏览器打开 `小伴ClassBee-最新版本.html`。下方截图均来自这个版本，姓名、分数和卷面都是演示数据，识别过程为模拟，伴学助手使用预设回答。
+从[在线演示](https://soosdsgzc.github.io/classbee/#sample)进入「录入试卷」，点「体验示例卷（6 份）」即可开始。在线版只用虚构数据，关闭了文件导入和扫码传图。识别过程为模拟，伴学助手使用预设回答，刷新即可重置。
+
+想离线体验，可下载上方团队原版 ZIP，解压后在浏览器打开 `小伴ClassBee-最新版本.html`。下方实机图来自基于 v24 的在线演示。
 
 ### 01　从工作台录入试卷
 
-选「录入试卷」，核对班级与试卷名称，点击「体验示例卷（6 份）」。无需提供学生资料。
+从工作台进入时，先选「录入试卷」，再核对班级与试卷名称。体验这批示例卷无需提供学生资料。
 
 ![选择班级、考试日期、试卷名称和内置示例卷](../assets/projects/classbee-input.png)
 
 ### 02　把时间留给异常卷
 
-这批卷子有 **2 份异常、4 份可批量确认**。右边选一份异常卷，左边能直接对照题目、作答和批改标记。老师可以先处理无异常的四份，再逐题核实另外两份。
+这批卷子有 **2 份异常、4 份可批量确认**。点开第一份异常卷，第 7 题问「3.05 米合多少厘米」，学生写了 350。对照原卷，正确答案是 305 厘米。老师可以先处理无异常的四份，再逐题核实另外两份。
 
 ![六份随堂练习的复核界面，卷面和异常名单并排](../assets/projects/classbee-check.png)
 
