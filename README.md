@@ -11,27 +11,27 @@
 ## <picture><img src="assets/lab.svg" width="27" align="absmiddle" alt=""></picture> 精选项目
 
 <p>
-  <a href="https://github.com/soosdsgzc/hydrogen-report"><picture><img src="assets/logos/hydrogen.svg" width="22" align="absmiddle" alt=""></picture> <strong>氢研</strong></a>&ensp;·&ensp;氢能可研报告&emsp;<a href="https://soosdsgzc.github.io/hydrogen-report/" title="打开氢研示例工作台，续写报告并导出 Word">演示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;20:12</sub><br>
+  <a href="https://github.com/soosdsgzc/hydrogen-report"><picture><img src="assets/logos/hydrogen.svg" width="22" align="absmiddle" alt=""></picture> <strong>氢研</strong></a>&ensp;·&ensp;氢能可研报告&emsp;<a href="https://soosdsgzc.github.io/hydrogen-report/" title="打开氢研示例工作台，续写报告并导出 Word">演&NoBreak;示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;20:12</sub><br>
   打开鄂尔多斯示例，保留已写完的六章，从第七章「财务评价」接着写，最后导出 Word 工作稿。
 </p>
 
 <p>
-  <a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="22" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a>&ensp;·&ensp;3D 沙盒&emsp;<a href="https://soosdsgzc.github.io/qingye/?v=00232cc86f01" title="电脑试玩 · 12 月 26 日版">试玩&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;19:55</sub><br>
+  <a href="https://github.com/soosdsgzc/sunnyfield-blocks"><picture><img src="assets/logos/qingye.svg" width="22" align="absmiddle" alt=""></picture> <strong>晴野方块</strong></a>&ensp;·&ensp;3D 沙盒&emsp;<a href="https://soosdsgzc.github.io/qingye/?v=00232cc86f01" title="电脑试玩 · 12 月 26 日版">试&NoBreak;玩&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;19:55</sub><br>
   带上绒尾狐，在湖边盖间小屋。按「−」收起任务看日出，按 Esc 导出世界，换台电脑接着盖。
 </p>
 
 <p>
-  <a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="22" align="absmiddle" alt=""></picture> <strong>云帆 Work 3.0</strong></a>&ensp;·&ensp;办公工作台&emsp;<a href="https://soosdsgzc.github.io/yunfan-work/" title="试用云帆工作台，核对预算或办理模拟报销">试用&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;19:30</sub><br>
+  <a href="https://github.com/soosdsgzc/yunfan-work"><picture><img src="assets/logos/yunfan.svg" width="22" align="absmiddle" alt=""></picture> <strong>云帆 Work 3.0</strong></a>&ensp;·&ensp;AI&nbsp;办公&emsp;<a href="https://soosdsgzc.github.io/yunfan-work/" title="试用云帆工作台，核对预算或办理模拟报销">试&NoBreak;用&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;19:30</sub><br>
   上海出差两天，预算 1,120 元。把市内交通改成 100 元，重新核对，去「我的单据」找回执。
 </p>
 
 <p>
-  <a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="22" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a>&ensp;·&ensp;版本对比&emsp;<a href="https://soosdsgzc.github.io/spectrum-eval/#report/after/compare" title="对照光谱的两版示例报告">试用&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.21&nbsp;21:51</sub><br>
+  <a href="https://github.com/soosdsgzc/spectrum-eval"><picture><img src="assets/logos/spectrum.svg" width="22" align="absmiddle" alt=""></picture> <strong>光谱评测台</strong></a>&ensp;·&ensp;版本对比&emsp;<a href="https://soosdsgzc.github.io/spectrum-eval/#report/after/compare" title="对照光谱的两版示例报告">试&NoBreak;用&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.21&nbsp;21:51</sub><br>
   同一组 12 道示例题，从通过 7 道到 10 道。点开「问题归因」，看看改去杭州后，助手为什么还用上海标准。
 </p>
 
 <p>
-  <a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="22" align="absmiddle" alt=""></picture> <strong>ClassBee</strong></a>&ensp;·&ensp;试卷复核&emsp;<a href="https://soosdsgzc.github.io/classbee/#sample" title="用六份示例卷体验 ClassBee 复核流程">演示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.18&nbsp;16:09</sub><br>
+  <a href="projects/classbee.md"><picture><img src="assets/logos/classbee.svg" width="22" align="absmiddle" alt=""></picture> <strong>ClassBee</strong></a>&ensp;·&ensp;试卷复核&emsp;<a href="https://soosdsgzc.github.io/classbee/#sample" title="用六份示例卷体验 ClassBee 复核流程">演&NoBreak;示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.18&nbsp;16:09</sub><br>
   满分卷为什么还要复核？录入 6 份示例卷，批量确认 4 份，再对照原卷核查另外 2 份。
 </p>
 
