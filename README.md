@@ -11,6 +11,11 @@
 ## <picture><img src="assets/lab.svg" width="27" align="absmiddle" alt=""></picture> 精选项目
 
 <p>
+  <a href="https://github.com/soosdsgzc/youju"><picture><img src="assets/logos/youju.svg" width="22" align="absmiddle" alt=""></picture> <strong>有据</strong></a>&ensp;·&ensp;任务核对台&emsp;<a href="https://soosdsgzc.github.io/youju/" title="对照两条群聊原话，起草客户回复并导出交接表">演&NoBreak;示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.28&nbsp;20:09</sub><br>
+  销售说 18 日应该能上线，负责人说本期不做。对照原话，起草更正回复，再核对 3 条变更，导出交接表。
+</p>
+
+<p>
   <a href="https://github.com/soosdsgzc/hydrogen-report"><picture><img src="assets/logos/hydrogen.svg" width="22" align="absmiddle" alt=""></picture> <strong>氢研</strong></a>&ensp;·&ensp;氢能可研报告&emsp;<a href="https://soosdsgzc.github.io/hydrogen-report/" title="打开氢研示例工作台，续写报告并导出 Word">演&NoBreak;示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.27&nbsp;20:12</sub><br>
   打开鄂尔多斯示例，保留已写完的六章，从第七章「财务评价」接着写，最后导出 Word 工作稿。
 </p>
@@ -67,6 +72,8 @@
 
 ### Featured projects
 
+- [NOEMA Youju](https://github.com/soosdsgzc/youju) · Task review [Demo ↗](https://soosdsgzc.github.io/youju/)&emsp;<sub>Updated&nbsp;2026.12.28&nbsp;20:09&nbsp;UTC+8</sub><br>
+  Can we ship on the 18th? Compare two conflicting messages, draft a correction and review three changes before exporting the handoff.
 - [Hydrogen Reports](https://github.com/soosdsgzc/hydrogen-report) · Feasibility studies [Demo ↗](https://soosdsgzc.github.io/hydrogen-report/)&emsp;<sub>Updated&nbsp;2026.12.27&nbsp;20:12&nbsp;UTC+8</sub><br>
   Resume the Ordos sample at chapter seven, keep the first six chapters intact and export a Word draft.
 - [Sunnyfield Blocks](https://github.com/soosdsgzc/sunnyfield-blocks) · 3D sandbox [Play ↗](https://soosdsgzc.github.io/qingye/?v=00232cc86f01)&emsp;<sub>Updated&nbsp;2026.12.27&nbsp;19:55&nbsp;UTC+8</sub><br>
