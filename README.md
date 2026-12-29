@@ -11,6 +11,11 @@
 ## <picture><img src="assets/lab.svg" width="27" align="absmiddle" alt=""></picture> 精选项目
 
 <p>
+  <a href="https://github.com/soosdsgzc/mira"><picture><img src="assets/logos/mira.svg" width="22" align="absmiddle" alt=""></picture> <strong>映造 MIRA</strong></a>&ensp;·&ensp;AI 商品创作&emsp;<a href="https://soosdsgzc.github.io/mira/" title="摆放三款商品，对照方图与竖版，下载当前成片">试&NoBreak;用&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.29&nbsp;20:16</sub><br>
+  把面霜罐往右下拖，松枝挡住了标签。点「落回摆放线」，对照 6 张试样，选一张下载。
+</p>
+
+<p>
   <a href="https://github.com/soosdsgzc/youju"><picture><img src="assets/logos/youju.svg" width="22" align="absmiddle" alt=""></picture> <strong>有据</strong></a>&ensp;·&ensp;任务核对台&emsp;<a href="https://soosdsgzc.github.io/youju/" title="对照两条群聊原话，起草客户回复并导出交接表">演&NoBreak;示&nbsp;↗</a>&emsp;<sub>更&NoBreak;新&NoBreak;于&nbsp;2026.12.28&nbsp;20:09</sub><br>
   销售说 18 日应该能上线，负责人说本期不做。对照原话，起草更正回复，再核对 3 条变更，导出交接表。
 </p>
@@ -72,6 +77,8 @@
 
 ### Featured projects
 
+- [MIRA](https://github.com/soosdsgzc/mira) · Product photography [Try ↗](https://soosdsgzc.github.io/mira/)&emsp;<sub>Updated&nbsp;2026.12.29&nbsp;20:16&nbsp;UTC+8</sub><br>
+  Drag the jar behind the pine branch, then bring the label back into view. Compare six shots and download your favorite.
 - [NOEMA Youju](https://github.com/soosdsgzc/youju) · Task review [Demo ↗](https://soosdsgzc.github.io/youju/)&emsp;<sub>Updated&nbsp;2026.12.28&nbsp;20:09&nbsp;UTC+8</sub><br>
   Can we ship on the 18th? Compare two conflicting messages, draft a correction and review three changes before exporting the handoff.
 - [Hydrogen Reports](https://github.com/soosdsgzc/hydrogen-report) · Feasibility studies [Demo ↗](https://soosdsgzc.github.io/hydrogen-report/)&emsp;<sub>Updated&nbsp;2026.12.27&nbsp;20:12&nbsp;UTC+8</sub><br>

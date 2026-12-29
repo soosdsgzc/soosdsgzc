@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs><linearGradient id="surface" x1="0" y1="0" x2="0.5" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#E3EEFF"/></linearGradient></defs>
+  <rect x="100" y="113" width="824" height="824" rx="186" fill="#25407a" opacity=".13"/>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#surface)" stroke="#d3dff5" stroke-width="2"/>
+  <g transform="translate(190 305) scale(4.5)"><title>映造 mira</title><defs><linearGradient id="mira1a" x1="5%" y1="18%" x2="80%" y2="74%"><stop offset="0%" stop-color="#a4eaff"/><stop offset="38%" stop-color="#56b9ff"/><stop offset="100%" stop-color="#1c60ee"/></linearGradient><linearGradient id="mira1b" x1="1%" y1="37%" x2="95%" y2="62%"><stop offset="0%" stop-color="#93e7ff"/><stop offset="36%" stop-color="#3596ff"/><stop offset="75%" stop-color="#135df4"/><stop offset="100%" stop-color="#1e42dd"/></linearGradient><linearGradient id="mira1c" x1="6%" y1="12%" x2="84%" y2="92%"><stop offset="0%" stop-color="#99eaff"/><stop offset="20%" stop-color="#449eff"/><stop offset="53%" stop-color="#1d5afa"/><stop offset="81%" stop-color="#3538f2"/><stop offset="100%" stop-color="#6455f6"/></linearGradient><linearGradient id="mira1d" x1="0%" y1="0%" x2="88%" y2="89%"><stop offset="0%" stop-color="#0056e9"/><stop offset="58%" stop-color="#1433ce"/><stop offset="100%" stop-color="#2e1bd0"/></linearGradient></defs>
+   <g transform="translate(97 46) scale(1) translate(-97 -46)">
+     <g opacity="1" transform="translate(0 0)">
+       <path fill="url(#mira1a)" d="M27.5 15C11 22 1.8 35.8 1.8 52C1.8 68.6 12.4 80 27.5 85C23.7 75.8 38.2 58 18.2 41C18.8 31.7 22.4 22.6 27.5 15Z"/>
+       <path fill="#1055D5" d="M18.2 41C11 58.3 15.2 73.8 27.5 85C21.6 72 33.6 58 18.2 41Z"/>
+     </g>
+     <g opacity="1" transform="translate(0 0)">
+       <path fill="url(#mira1b)" d="M63 7.8C38.5 6.2 17.9 27.2 17.9 52.2C17.9 77.5 45.9 94.2 75.6 84.2C90 66 75 48 60 25C60.1 19.1 61.5 12.8 63 7.8Z"/>
+     </g>
+     <circle cx="97" cy="46" r="44" fill="url(#mira1c)"/>
+     <path fill="url(#mira1d)" opacity="1" d="M60.12 22C58.7 45 68.8 64.1 75 84.1A44 44 0 0 1 60.12 22Z"/>
+   </g>
+</g></svg>
